@@ -1,7 +1,6 @@
 # RadioBeatss
 
-Radio Online copiada por los Gallos rebeldes.
-
+Radio Online desarrollada para Sopitya DJ
 # Enlace
 
 https://github.com/ismasalamea/RadioBeatss
